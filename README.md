@@ -14,7 +14,7 @@
 
 -------------------------------------------------------
 
-Google社交资料平台：profile.google.com/@ygkkk
+Google社交资料平台：https://profile.google.com/@ygkkk
 
 甬哥YouTube频道：https://youtube.com/@ygkkk?sub_confirmation=1
 
