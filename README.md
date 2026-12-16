@@ -14,6 +14,8 @@
 
 -------------------------------------------------------
 
+Google社交资料平台：profile.google.com/@ygkkk
+
 甬哥YouTube频道：https://youtube.com/@ygkkk?sub_confirmation=1
 
 甬哥推特X账号地址：https://x.com/ygkkkg
